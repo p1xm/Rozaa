@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <meta name="theme-color" content="#0b1030">
+  <title>لروزا 🌹</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <audio id="song" preload="auto" loop></audio>
+
+  <section id="welcome">
+    <div class="curtain right"></div><div class="curtain left"></div>
+    <div class="welcome-box">
+      <div class="rose">🌹</div>
+      <h1 id="typed" aria-live="polite"></h1>
+      <button id="enter" class="btn glow">ادخلي يا قمر 🌙</button>
+    </div>
+  </section>
+
+  <main id="site" hidden>
+    <section class="hero">
+      <p class="small reveal">النهارده يومك ✨</p>
+      <h2 class="title reveal">كل سنة وإنتي طيبة<br><span id="heroName"></span></h2>
+
+      <div class="cake reveal" id="cake" role="button" tabindex="0" aria-label="طفي الشمع">
+        <div class="candles">
+          <i class="candle"><b></b></i><i class="candle"><b></b></i><i class="candle"><b></b></i>
+        </div>
+        <div class="layer top"></div><div class="layer bottom"></div><div class="plate"></div>
+      </div>
+      <p class="hint reveal" id="cakeHint">اتمني أمنية ودوسي على التورتة 🎂</p>
+      <div class="down" aria-hidden="true">⌄</div>
+    </section>
+
+    <section>
+      <h3 class="reveal">رسايل ليكي 💌</h3>
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <section>
+      <h3 class="reveal">أحلى صور لأحلى روزا</h3>
+      <p class="hint reveal">دوسي على أي صورة تكبر</p>
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <section>
+      <h3 class="reveal">فيه جواب علشانك</h3>
+      <button class="envelope reveal" id="envelope" aria-label="افتحي الجواب">
+        <span class="flap"></span><span class="seal">❤</span>
+      </button>
+      <p class="hint reveal" id="envHint">دوسي على الظرف</p>
+      <article id="letter" class="letter" hidden></article>
+    </section>
+
+    <section class="ask">
+      <h3 class="reveal">سؤال أخير... بتحبيني؟ 🥺</h3>
+      <div class="answers reveal">
+        <button id="yes" class="btn glow">آه طبعاً ❤️</button>
+        <button id="no" class="btn ghost">لأ 🙄</button>
+      </div>
+      <p id="answer" class="answer" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <button id="music" class="music" hidden aria-label="إيقاف الأغنية">♫</button>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="close" aria-label="إغلاق">×</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
